@@ -1,4 +1,4 @@
-# B
+# block3-profiles 🌐
 
 ## 🚀 Description
 
